@@ -1,0 +1,15 @@
+using CustomerForms.Core.Models;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CustomerForms.Core.Dtos
+{
+    public  class UnitDto :  BaseModel<long>
+    {
+        public string Name { get; set; }
+        public string Description { get; set; }
+    }
+}
